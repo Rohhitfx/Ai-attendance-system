@@ -52,8 +52,8 @@ src/
 You need Python 3.10 or newer and a free [Supabase](https://supabase.com) project.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/ai-attendance-system.git
-cd ai-attendance-system
+git clone https://github.com/Rohhitfx/Ai-attendance-system.git
+cd Ai-attendance-system
 pip install -r requirements.txt
 ```
 
@@ -80,12 +80,8 @@ Python, Streamlit, dlib, scikit-learn, Resemblyzer, librosa, Supabase, bcrypt, N
 - Needs a camera and microphone for the full experience
 - Built as a learning project, not tested for large-scale use
 
-## Acknowledgements
-
-This project started from the Apna College AI attendance tutorial project. I customised it with my own branding and changes (list your changes here).
-
-## Author
 
 **Rohit Kailas Lande**
 MCA student, Deogiri College, Chhatrapati Sambhajinagar
 Email: rohhitlandefx@gmail.com
+GitHub: [Rohhitfx](https://github.com/Rohhitfx)
