@@ -14,9 +14,9 @@ This guide walks through deploying **AI Attendance System** live on [Streamlit C
    - `subjects`
    - `subject_students`
    - `attendance_logs`
-4. Copy your project credentials from **Project Settings → API**:
+4. Copy your project credentials from **Project Settings → API Keys**:
    - **Project URL** (`SUPABASE_URL`)
-   - **API Key** (`SUPABASE_KEY`) — use your `anon` public key (with matching RLS policies if enabled) or service key only for trusted private deployments.
+   - **Secret / `service_role` Key** (`SUPABASE_KEY`) — since all tables have RLS enabled with no public `anon` policies and Streamlit runs server-side, store the server-side key only inside Streamlit Cloud Secrets (never in client code or Git).
 
 > **Security note:** Never commit `.streamlit/secrets.toml` or real API keys to GitHub. `.gitignore` already excludes it.
 

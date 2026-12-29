@@ -48,3 +48,13 @@ create index if not exists idx_subject_students_student_id on public.subject_stu
 create index if not exists idx_attendance_logs_subject_id on public.attendance_logs(subject_id);
 create index if not exists idx_attendance_logs_student_id on public.attendance_logs(student_id);
 create index if not exists idx_attendance_logs_timestamp on public.attendance_logs(timestamp);
+
+-- Enable Row Level Security (RLS) on all public tables.
+-- Because this app uses Streamlit server-side auth (bcrypt teachers + Face ID students)
+-- instead of Supabase Auth, keep no public anon policies and use the server-side
+-- secret / service_role key inside Streamlit Cloud Secrets (never in client code).
+alter table public.teachers enable row level security;
+alter table public.students enable row level security;
+alter table public.subjects enable row level security;
+alter table public.subject_students enable row level security;
+alter table public.attendance_logs enable row level security;
