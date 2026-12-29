@@ -1,0 +1,5 @@
+git
+build-essential
+libsndfile1
+ffmpeg
+libglib2.0-0

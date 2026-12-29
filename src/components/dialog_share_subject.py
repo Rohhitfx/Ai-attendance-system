@@ -1,13 +1,27 @@
-import streamlit as st
+import io
+import os
 
 import segno
-import io
+import streamlit as st
+
+from src.database.config import get_secret
+
+
+def get_app_domain() -> str:
+    app_url = get_secret("APP_URL")
+    if app_url:
+        return app_url.rstrip("/")
+
+    railway_domain = os.environ.get("RAILWAY_PUBLIC_DOMAIN")
+    if railway_domain:
+        return f"https://{railway_domain.rstrip('/')}"
+
+    return "http://localhost:8501"
 
 
 @st.dialog("Share Class Link")
 def share_subject_dialog(subject_name, subject_code):
-    # Replace with the link of your own deployed app (or http://localhost:8501 while testing)
-    app_domain = "YOUR-APP-NAME.streamlit.app"
+    app_domain = get_app_domain()
     join_url = f"{app_domain}/?join-code={subject_code}"
 
     st.header("Scan to Join")
@@ -29,5 +43,6 @@ def share_subject_dialog(subject_name, subject_code):
     with col2:
         st.markdown('### Scan to Join')
         st.image(out.getvalue(), caption='QRCODE for class joining')
+
 
         
