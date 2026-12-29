@@ -1,5 +1,7 @@
 # Streamlit Community Cloud Deployment Guide
 
+> **Live Deployment:** [https://ai-attendance-system-5avg5rgjdw9dtcz6v5tvqn.streamlit.app/](https://ai-attendance-system-5avg5rgjdw9dtcz6v5tvqn.streamlit.app/)
+
 This guide walks through deploying **AI Attendance System** live on [Streamlit Community Cloud](https://share.streamlit.io/) with [Supabase](https://supabase.com/).
 
 ## 1. Set Up Supabase
@@ -34,7 +36,7 @@ This guide walks through deploying **AI Attendance System** live on [Streamlit C
 ```toml
 SUPABASE_URL = "https://your-project-ref.supabase.co"
 SUPABASE_KEY = "your-supabase-api-key"
-APP_URL = "https://your-app-name.streamlit.app"
+APP_URL = "https://ai-attendance-system-5avg5rgjdw9dtcz6v5tvqn.streamlit.app"
 ```
 
 5. Click **Deploy!**

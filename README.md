@@ -1,13 +1,13 @@
 # AI Attendance System
 
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Live App](https://img.shields.io/badge/Live%20Demo-Streamlit%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://ai-attendance-system-5avg5rgjdw9dtcz6v5tvqn.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)](https://supabase.com/)
 [![GitHub](https://img.shields.io/badge/Repository-Ai--attendance--system-181717?logo=github)](https://github.com/Rohhitfx/Ai-attendance-system)
 
 A web application that automates classroom attendance using **face recognition** and **voice recognition**. Teachers can capture or upload a class photo or record students saying "present", and the system identifies enrolled students and logs attendance to Supabase.
 
-> **Live Demo:** _Pending Streamlit Community Cloud deployment — follow [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) and replace this line with your `https://<your-app>.streamlit.app` URL._
+> **Live Demo:** [https://ai-attendance-system-5avg5rgjdw9dtcz6v5tvqn.streamlit.app/](https://ai-attendance-system-5avg5rgjdw9dtcz6v5tvqn.streamlit.app/)
 
 ---
 
